@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../Java 1"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "programacion"
+	}
+}

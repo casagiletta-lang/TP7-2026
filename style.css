@@ -1,0 +1,140 @@
+body{
+    background-color: rgb(231, 228, 228);
+    align-content: center;
+}
+.Titulo1{
+    height: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    align-items: center;
+    font-size: 25px;
+    color: rgb(18, 46, 26);
+}
+
+header{
+    height: 150px;
+    border: solid;
+    border-color: green;
+    border-width: 2px;
+    height: 50px;
+}
+
+nav{
+    height: 50px;
+    border: solid;
+    border-color: rgb(3, 14, 3);
+    border-width: 3px;
+    margin-top: 20px;
+    display: flex;
+    word-spacing: 5px;
+    text-align: left;
+}
+main{
+    justify-items: center;
+}
+
+a{
+    margin: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    text-decoration: none;
+    margin-left: 20%;
+}
+.Titulo
+{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 60px;
+    color: rgb(18, 46, 26);
+}
+.Articulos {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    border: solid;
+    border-color: rgb(3, 14, 3);
+    border-width: 3px;
+    padding: 50px;
+}
+.agustin{
+    width: 330px;
+    height: 350px;
+}
+.santi{
+    width: 330px;
+    height: 350px;
+}
+article {
+    background-color: #55e6e6; 
+    width: 350px; 
+    height: 450px; 
+    margin: 15px;  
+    padding: 30px;
+    text-align: center;
+    border-radius: 15px;
+
+}
+.uno{
+    width: 100px;
+    height: 100px;
+}
+.dos{
+    width: 100px;
+    height: 200px;
+}
+.tres{
+    width: 100px;
+    height: 100px;
+}
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.jos{
+    display: flex;
+    align-items: center;
+
+}
+.hol{
+    width: 50px;
+    height: 50px;
+    margin-right: 500px;
+}
+.notas{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 20px;
+    color: rgb(18, 46, 26);
+}
+.contenedor{
+    display: flex;
+
+}
+.momo10{
+    display: flex;
+    background-color: #55e6e6; 
+    margin: 70px;
+}
+.momo11{
+    display: flex;
+    background-color: #a5d4d4; 
+}
+.notas{
+    width: 250px;
+    height: 250px;
+    display: flex;
+
+}
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid black;
+    padding: 20px 40px;
+    margin-top: 20px;
+}
+
+footer img {
+    width: 80px;
+}
